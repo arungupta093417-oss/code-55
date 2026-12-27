@@ -1,0 +1,29 @@
+import java.util.Scanner ;
+public class a {
+    public static void main (String[] args){
+        Scanner sc = new Scanner (System.in);
+        long n = sc.nextInt();
+        for(int i=0;i<n;i++){
+            long x = sc.nextInt();
+            if(x== 0) {
+                System.out.print(0);
+            }
+            while (x>0){
+                long digit = x%10;
+                System.out.print(digit + " ");
+                x = x/10;
+            }
+            System.out.println();
+        }
+     }
+}  
+            
+
+
+
+
+
+
+
+
+
